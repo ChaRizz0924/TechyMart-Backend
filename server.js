@@ -23,7 +23,7 @@ db.connect(err => {
 // Routes
 
 // Get all sales
-app.get("/api/sales", (req, res) => {
+app.get("/", (req, res) => {
   db.query("SELECT * FROM sales", (err, result) => {
     if (err) res.status(500).send(err);
     else res.json(result);
